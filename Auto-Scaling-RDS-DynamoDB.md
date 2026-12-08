@@ -1,12 +1,11 @@
 # AWS Concepts – Auto Scaling, RDS & DynamoDB
 
-# 13. Amazon EC2 Auto Scaling
+# 13. Amazon EC2 Auto Scalin
 
 ## 1. What is EC2 Auto Scaling?
 
 Amazon EC2 Auto Scaling is an AWS service that automatically increases or decreases the number of EC2 instances based on application demand.
-
-It helps maintain application availability while optimizing infrastructure costs.
+It help maintain application availability while optimizing infrastructure costs.
 
 ### Why do we need Auto Scaling?
 
@@ -86,9 +85,7 @@ Suppose your configuration is:
 | Maximum Capacity | 5 |
 
 During normal traffic, Auto Scaling maintains 3 instances.
-
 When traffic increases, it may scale out to 5 instances.
-
 When traffic decreases, it may scale in to 2 or 3 instances depending on the scaling policy.
 
 ## 5. Types of Scaling
@@ -164,7 +161,6 @@ Minimum is the lowest capacity, desired is the target capacity, and maximum is t
 ## 1. What is Amazon RDS?
 
 Amazon RDS is a managed relational database service provided by AWS.
-
 It allows developers to create, operate, and scale relational databases without managing the underlying database infrastructure themselves.
 
 AWS handles many administrative tasks, including:
