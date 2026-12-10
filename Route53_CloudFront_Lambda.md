@@ -108,7 +108,6 @@ AWS Lambda is a **serverless compute service** that runs code in response to eve
 When a user uploads an image to an S3 bucket, a Lambda function can automatically resize that image.
 
 ### Lambda vs EC2
-
 | EC2 | Lambda |
 |---|---|
 | Manage virtual servers | No server management |
@@ -123,7 +122,6 @@ AWS Lambda is a serverless compute service that executes code automatically in r
 ---
 
 ## Quick Revision
-
 | Service | Main Purpose |
 |---|---|
 | Route 53 | DNS and traffic routing |
