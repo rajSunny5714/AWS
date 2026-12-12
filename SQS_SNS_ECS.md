@@ -26,7 +26,8 @@ Producer → SQS Queue → Consumer
 ### Real-World Example
 An e-commerce application places an order. SQS stores the order-processing message, and a background worker processes it.
 
-**Interview:** What is SQS?
+**Interview:** 
+What is SQS?
 
 SQS is an AWS message queuing service used for asynchronous communication between distributed application components.
 
@@ -59,7 +60,8 @@ Amazon SNS is a fully managed publish-subscribe messaging service used to send n
 ### Real-World Example
 When an order is placed, SNS can publish an event to multiple subscribers for email notifications, inventory updates, and other workflows.
 
-**Interview:** What is SNS?
+**Interview:** 
+What is SNS?
 
 SNS is a publish-subscribe messaging service that distributes messages from publishers to multiple subscribers.
 
@@ -102,7 +104,8 @@ Amazon ECS is a fully managed container orchestration service used to deploy, ma
 ### Real-World Example
 Deploy multiple Spring Boot microservices as Docker containers using ECS and Fargate.
 
-**Interview:** What is ECS?
+**Interview:** 
+What is ECS?
 
 ECS is an AWS container orchestration service used to deploy, manage, and scale containerized applications.
 
