@@ -29,7 +29,6 @@ Amazon EKS is a managed Kubernetes service used to deploy, manage, and scale con
     Pod 1     Pod 2
  (Spring)   (React)
 ```
-
 **Interview:** What is EKS?
 
 EKS is AWS's managed Kubernetes service for running containerized applications.
