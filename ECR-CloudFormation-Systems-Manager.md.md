@@ -1,4 +1,3 @@
-
 # AWS Concepts – ECR, CloudFormation & Systems Manager
 
 ## 25. Amazon ECR (Elastic Container Registry)
@@ -197,11 +196,3 @@ Imagine deploying a Spring Boot microservices application:
 1. Build Docker images and store them in ECR.
 2. Use CloudFormation to create EC2, networking, and other AWS resources.
 3. Use Systems Manager to remotely manage instances and automate maintenance.
-
-## Completed Topics: 27 / 36
-
-## Next Topics
-
-1. AWS Secrets Manager
-2. AWS KMS
-3. AWS CloudTrail
