@@ -1,4 +1,3 @@
-
 # AWS Concepts – Secrets Manager, KMS & CloudTrail
 
 ## 28. AWS Secrets Manager
@@ -184,11 +183,3 @@ For a secure Spring Boot application:
 1. Store database passwords in Secrets Manager.
 2. Use KMS for encryption key management.
 3. Use CloudTrail to audit AWS API activity.
-
-## Completed Topics: 30 / 36
-
-## Next Topics
-
-1. AWS WAF
-2. AWS CodePipeline
-3. AWS CodeBuild
