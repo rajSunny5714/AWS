@@ -1,4 +1,3 @@
-
 # AWS Concepts – WAF, CodePipeline & CodeBuild
 
 ## 31. AWS WAF (Web Application Firewall)
@@ -192,11 +191,3 @@ For a Spring Boot microservices project:
 1. AWS WAF protects the application from malicious web requests.
 2. CodePipeline automates the release workflow.
 3. CodeBuild compiles code and executes tests.
-
-## Completed Topics: 33 / 36
-
-## Next Topics
-
-1. AWS CodeDeploy
-2. AWS Step Functions
-3. AWS EventBridge
