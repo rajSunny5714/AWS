@@ -194,19 +194,3 @@ For a Spring Boot e-commerce microservices application:
 1. **CodeDeploy:** Deploy updated application versions.
 2. **Step Functions:** Coordinate order processing workflows.
 3. **EventBridge:** Route order and payment events to different services.
-
----
-
-## AWS Learning Roadmap – Completed
-
-- [x] 1–12: AWS Fundamentals, EC2, AMI, EBS, VPC, S3, IAM, CloudWatch, ELB
-- [x] 13–15: Auto Scaling, RDS, DynamoDB
-- [x] 16–18: Route 53, CloudFront, Lambda
-- [x] 19–21: SQS, SNS, ECS
-- [x] 22–24: EKS, Fargate, ECR
-- [x] 25–27: ECR, CloudFormation, Systems Manager
-- [x] 28–30: Secrets Manager, KMS, CloudTrail
-- [x] 31–33: WAF, CodePipeline, CodeBuild
-- [x] 34–36: CodeDeploy, Step Functions, EventBridge
-
-**Total: 36 topics completed!**
