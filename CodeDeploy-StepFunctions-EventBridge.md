@@ -1,7 +1,6 @@
 # AWS Concepts – CodeDeploy, Step Functions & EventBridge
 
 ## 34. AWS CodeDeploy
-
 ### What is CodeDeploy?
 AWS CodeDeploy is a deployment automation service used to deploy applications to EC2, Lambda, and on-premises servers.
 
@@ -138,7 +137,6 @@ Amazon EventBridge is a serverless event bus service used to receive, filter, ro
 - Custom and AWS service events.
 
 ### How It Works
-
 ```text
      AWS Services / Application
                 |
@@ -190,7 +188,6 @@ EventBridge supports event filtering, rules, and routing across multiple targets
 ## Real-World Project Connection
 
 For a Spring Boot e-commerce microservices application:
-
 1. **CodeDeploy:** Deploy updated application versions.
 2. **Step Functions:** Coordinate order processing workflows.
 3. **EventBridge:** Route order and payment events to different services.
